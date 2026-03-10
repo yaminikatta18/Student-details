@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Details</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    /* NEW MERGED BACKGROUND */
+    background: linear-gradient(120deg,#f6d365,#fda085,#ff9a9e,#a18cd1);
+}
+
+header{
+    background:linear-gradient(90deg,#6a11cb,#2575fc);
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+footer{
+    background:#6a11cb;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+.container{
+    width:85%;
+    margin:auto;
+    margin-top:25px;
+}
+
+section{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+section:hover{
+    transform:scale(1.02);
+}
+
+h2{
+    color:#6a11cb;
+    margin-bottom:15px;
+    border-left:6px solid #ff4e8a;
+    padding-left:10px;
+}
+
+ul{list-style:none;}
+li{padding:6px;font-size:18px;}
+
+a{
+    color:#6a11cb;
+    text-decoration:underline;
+}
+
+/* Education Grid */
+.edu-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:5px;
+    margin-top:10px;
+}
+
+.edu-grid div{
+    padding:12px;
+    text-align:center;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.edu-header{
+    background:#6a11cb;
+    color:white;
+}
+
+.edu-box{
+    background:#f3e8ff;
+}
+
+/* Certificates */
+.certificates{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+    margin-top:15px;
+}
+
+.certificates img{
+    width:300px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.certificates img:hover{
+    transform:scale(1.08);
+}
+</style>
+</head>
+
+<body>
+
+<header>Student Details</header>
+
+<div class="container">
+
+<section>
+<h2>Academic Details</h2>
+<ul>
+<li><b>Name:</b> Yamini Katta</li>
+<li><b>Branch:</b> CSE</li>
+<li><b>Roll Number:</b> 2520030380</li>
+</ul>
+</section>
+
+<section>
+<h2>Personal Details</h2>
+<ul>
+<li><b>Name:</b> Yamini Katta</li>
+<li><b>Date of Birth:</b> 18-09-2007</li>
+<li><b>Father Name:</b> Katta Srinivasa Rao</li>
+<li><b>Mother Name:</b> Katta Anusha</li>
+</ul>
+</section>
+
+<section>
+<h2>Social Media</h2>
+<ul>
+<li>Email: <a href="mailto:yaminikatta11@gmail.com">yaminikatta11@gmail.com</a></li>
+<li>Instagram: <a href="https://www.instagram.com/yamini_katta07" target="_blank">yamini_katta07</a></li>
+<li>GitHub: <a href="https://github.com/yaminikatta18" target="_blank">yamini_katta18</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/in/yamini-katta" target="_blank">Yamini Katta</a></li>
+</ul>
+</section>
+
+<section>
+<h2>Education Qualification</h2>
+
+<div class="edu-grid">
+<div class="edu-header">Qualification</div>
+<div class="edu-header">Institute</div>
+<div class="edu-header">Year</div>
+<div class="edu-header">Percentage</div>
+
+<div class="edu-box">B.Tech (CSE)</div>
+<div class="edu-box">KLH University</div>
+<div class="edu-box">2025-2029</div>
+<div class="edu-box">-</div>
+
+<div class="edu-box">Intermediate</div>
+<div class="edu-box">New Vision Jr. College</div>
+<div class="edu-box">2023-2025</div>
+<div class="edu-box">88%</div>
+
+<div class="edu-box">SSC</div>
+<div class="edu-box">Jawahar Vidhyalayam</div>
+<div class="edu-box">2022-2023</div>
+<div class="edu-box">90.25%</div>
+</div>
+
+</section>
+
+<section>
+<h2>Certifications & Badges</h2>
+<div class="certificates">
+<div>
+<h3>HTML Certification – Cisco</h3>
+<img src="ciscoHTML.png">
+</div>
+<div>
+<h3>HTML Badge – Cisco</h3>
+<img src="ciscobadge.png">
+</div>
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 Yamini Katta | Contact: 8309113354</p>
+</footer>
+
+</body>
+</html>
